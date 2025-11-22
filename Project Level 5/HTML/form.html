@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <header><h1>CONTACT ME</h1></header>
+     <form action="/contact-me" method="post">  
+        <!-- action for where u send data...method post is for http -->
+        <label for="name">Name</label>
+        <input type="text" id="name" placeholder="Your name">
+        <!-- label is used for naming before field..it connects input and label name-->
+        <!-- type text will make a field where u type data -->
+         <!-- placeholder is used to give hint what u should write -->
+        <br><br>
+        <label for="email">Email Id</label>
+        <input type="text" id="email" placeholder="Write your email">
+        <br><br>
+
+        
+        Date of Birth:<input type="date"><br>
+        Your Photo: <input type="file">
+        <br>
+       Your Color : <input type="color">
+        <br>
+        Price Range: <input type="range">
+        <br>
+        Button : <input type="button" value="Click Me">
+        <!-- whatever you writ in value of button will be shown there  -->
+        <br><br>
+
+ <label for="male">Male</label>
+<input type="radio" id="male" name="gender" value="Male">
+<br>
+<label for="female">Female</label>
+<input type="radio" id="female" name="gender" value="female">
+<br>
+<label for="other">Other</label>
+<input type ="radio" id="other" name="gender" value="other">
+<br><br>
+<!-- as name of every radio type is same hence no more buttons can be selected -->
+ <!-- value is used for what u wanna put in that field and what that field is for -->
+
+<label for="1">5th class</label>
+<input type="checkbox" id="1" name="class" value="5th">
+<br>
+<label for="2">6th class</label>
+<input type="checkbox" id="2" name="class" value="6th">
+<br>
+<label for ="3">7th class</label>
+<input type="checkbox" id="3" name="class" value="7th">
+<br><br>
+
+<label for="1">Select Country</label>
+<select id="1" name="fruits">
+    <option value="India">India</option>
+    <option value="Nepal">Nepal</option>
+    <option value="USA">USA</option>
+    <option value="Other">Other</option>
+</select>
+<br><br>
+
+
+<textarea name="story" id="story" rows="4" cols="40">
+    Write your message here
+</textarea>
+<br>
+<br>
+
+ <input type="submit">
+ <!-- submit button can only submit ur whole form data -->
+    </form>
+</body>
+</html>
